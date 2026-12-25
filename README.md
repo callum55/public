@@ -4,7 +4,7 @@ Animated GIFs and pictures of Teddy the cat.
 
 ## Large clips
 
-Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 17 clips. Each clip loops, and starts and ends on the same sitting picture.
+Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 19 clips. Each clip loops, and starts and ends on the same sitting picture.
 
 Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-size GIF, a pose sheet, all the single frames and the frame times (`timing.json`).
 
@@ -13,9 +13,9 @@ Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-si
 | | | |
 | :-: | :-: | :-: |
 | <img src="teddy-large-clips/food/teddy-food-384px.gif" width="300" alt="Teddy: food"><br>[Food](teddy-large-clips/food) | <img src="teddy-large-clips/nap/teddy-nap-384px.gif" width="300" alt="Teddy: nap"><br>[Nap](teddy-large-clips/nap) | <img src="teddy-large-clips/bed-loaf/teddy-bed-loaf-384px.gif" width="300" alt="Teddy: bed loaf"><br>[Bed loaf](teddy-large-clips/bed-loaf) |
-| <img src="teddy-large-clips/curtain-peek/teddy-curtain-peek-384px.gif" width="300" alt="Teddy: curtain peek"><br>[Curtain peek](teddy-large-clips/curtain-peek) | <img src="teddy-large-clips/greeting/teddy-greeting-384px.gif" width="300" alt="Teddy: greeting"><br>[Greeting](teddy-large-clips/greeting) | <img src="teddy-large-clips/desk/teddy-desk-384px.gif" width="300" alt="Teddy: desk"><br>[Desk](teddy-large-clips/desk) |
-| <img src="teddy-large-clips/hot-chocolate/teddy-hot-chocolate-384px.gif" width="300" alt="Teddy: hot chocolate"><br>[Hot chocolate](teddy-large-clips/hot-chocolate) | <img src="teddy-large-clips/lifeguard/teddy-lifeguard-384px.gif" width="300" alt="Teddy: lifeguard"><br>[Lifeguard](teddy-large-clips/lifeguard) | <img src="teddy-large-clips/christmas/teddy-christmas-384px.gif" width="300" alt="Teddy: christmas"><br>[Christmas](teddy-large-clips/christmas) |
-| <img src="teddy-large-clips/captain-ship/teddy-captain-ship-384px.gif" width="300" alt="Teddy: captain ship"><br>[Captain ship](teddy-large-clips/captain-ship) |  |  |
+| <img src="teddy-large-clips/window/teddy-window-384px.gif" width="300" alt="Teddy: window"><br>[Window](teddy-large-clips/window) | <img src="teddy-large-clips/curtain-peek/teddy-curtain-peek-384px.gif" width="300" alt="Teddy: curtain peek"><br>[Curtain peek](teddy-large-clips/curtain-peek) | <img src="teddy-large-clips/greeting/teddy-greeting-384px.gif" width="300" alt="Teddy: greeting"><br>[Greeting](teddy-large-clips/greeting) |
+| <img src="teddy-large-clips/desk/teddy-desk-384px.gif" width="300" alt="Teddy: desk"><br>[Desk](teddy-large-clips/desk) | <img src="teddy-large-clips/hot-chocolate/teddy-hot-chocolate-384px.gif" width="300" alt="Teddy: hot chocolate"><br>[Hot chocolate](teddy-large-clips/hot-chocolate) | <img src="teddy-large-clips/lifeguard/teddy-lifeguard-384px.gif" width="300" alt="Teddy: lifeguard"><br>[Lifeguard](teddy-large-clips/lifeguard) |
+| <img src="teddy-large-clips/christmas/teddy-christmas-384px.gif" width="300" alt="Teddy: christmas"><br>[Christmas](teddy-large-clips/christmas) | <img src="teddy-large-clips/captain-ship/teddy-captain-ship-384px.gif" width="300" alt="Teddy: captain ship"><br>[Captain ship](teddy-large-clips/captain-ship) | <img src="teddy-large-clips/wander/teddy-wander-384px.gif" width="300" alt="Teddy: wander"><br>[Wander](teddy-large-clips/wander) |
 
 ### Play
 
