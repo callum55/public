@@ -4,7 +4,7 @@ Animated GIFs and pictures of Teddy the cat.
 
 ## Large clips
 
-Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 28 clips. Each clip loops, and starts and ends on the same sitting picture.
+Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 33 clips. Each clip loops, and starts and ends on the same sitting picture.
 
 Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-size GIF, a pose sheet, all the single frames and the frame times (`timing.json`).
 
@@ -16,6 +16,8 @@ Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-si
 | <img src="teddy-large-clips/window/teddy-window-384px.gif" width="300" alt="Teddy: window"><br>[Window](teddy-large-clips/window) | <img src="teddy-large-clips/curtain-peek/teddy-curtain-peek-384px.gif" width="300" alt="Teddy: curtain peek"><br>[Curtain peek](teddy-large-clips/curtain-peek) | <img src="teddy-large-clips/greeting/teddy-greeting-384px.gif" width="300" alt="Teddy: greeting"><br>[Greeting](teddy-large-clips/greeting) |
 | <img src="teddy-large-clips/desk/teddy-desk-384px.gif" width="300" alt="Teddy: desk"><br>[Desk](teddy-large-clips/desk) | <img src="teddy-large-clips/hot-chocolate/teddy-hot-chocolate-384px.gif" width="300" alt="Teddy: hot chocolate"><br>[Hot chocolate](teddy-large-clips/hot-chocolate) | <img src="teddy-large-clips/lifeguard/teddy-lifeguard-384px.gif" width="300" alt="Teddy: lifeguard"><br>[Lifeguard](teddy-large-clips/lifeguard) |
 | <img src="teddy-large-clips/christmas/teddy-christmas-384px.gif" width="300" alt="Teddy: christmas"><br>[Christmas](teddy-large-clips/christmas) | <img src="teddy-large-clips/captain-ship/teddy-captain-ship-384px.gif" width="300" alt="Teddy: captain ship"><br>[Captain ship](teddy-large-clips/captain-ship) | <img src="teddy-large-clips/wander/teddy-wander-384px.gif" width="300" alt="Teddy: wander"><br>[Wander](teddy-large-clips/wander) |
+| <img src="teddy-large-clips/sunbeam/teddy-sunbeam-384px.gif" width="300" alt="Teddy: sunbeam"><br>[Sunbeam](teddy-large-clips/sunbeam) | <img src="teddy-large-clips/side-flop/teddy-side-flop-384px.gif" width="300" alt="Teddy: side flop"><br>[Side flop](teddy-large-clips/side-flop) | <img src="teddy-large-clips/closed-door/teddy-closed-door-384px.gif" width="300" alt="Teddy: closed door"><br>[Closed door](teddy-large-clips/closed-door) |
+| <img src="teddy-large-clips/food-alarm/teddy-food-alarm-384px.gif" width="300" alt="Teddy: food alarm"><br>[Food alarm](teddy-large-clips/food-alarm) | <img src="teddy-large-clips/full-wash/teddy-full-wash-384px.gif" width="300" alt="Teddy: full wash"><br>[Full wash](teddy-large-clips/full-wash) |  |
 
 ### Play
 
