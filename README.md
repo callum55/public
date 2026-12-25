@@ -4,7 +4,7 @@ Animated GIFs and pictures of Teddy the cat.
 
 ## Large clips
 
-Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 33 clips. Each clip loops, and starts and ends on the same sitting picture.
+Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 37 clips. Each clip loops, and starts and ends on the same sitting picture.
 
 Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-size GIF, a pose sheet, all the single frames and the frame times (`timing.json`).
 
@@ -27,6 +27,13 @@ Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-si
 | <img src="teddy-large-clips/toy-mountain/teddy-toy-mountain-384px.gif" width="300" alt="Teddy: toy mountain"><br>[Toy mountain](teddy-large-clips/toy-mountain) | <img src="teddy-large-clips/feather-toy/teddy-feather-toy-384px.gif" width="300" alt="Teddy: feather toy"><br>[Feather toy](teddy-large-clips/feather-toy) | <img src="teddy-large-clips/bug-catcher/teddy-bug-catcher-384px.gif" width="300" alt="Teddy: bug catcher"><br>[Bug catcher](teddy-large-clips/bug-catcher) |
 | <img src="teddy-large-clips/box-inspector/teddy-box-inspector-384px.gif" width="300" alt="Teddy: box inspector"><br>[Box inspector](teddy-large-clips/box-inspector) | <img src="teddy-large-clips/zoomies/teddy-zoomies-384px.gif" width="300" alt="Teddy: zoomies"><br>[Zoomies](teddy-large-clips/zoomies) | <img src="teddy-large-clips/tail-chase/teddy-tail-chase-384px.gif" width="300" alt="Teddy: tail chase"><br>[Tail chase](teddy-large-clips/tail-chase) |
 | <img src="teddy-large-clips/sock-thief/teddy-sock-thief-384px.gif" width="300" alt="Teddy: sock thief"><br>[Sock thief](teddy-large-clips/sock-thief) |  |  |
+
+### With Callum and Caitlyn
+
+| | | |
+| :-: | :-: | :-: |
+| <img src="teddy-large-clips/caitlyn-cuddle/teddy-caitlyn-cuddle-384px.gif" width="300" alt="Teddy: caitlyn cuddle"><br>[Caitlyn cuddle](teddy-large-clips/caitlyn-cuddle) | <img src="teddy-large-clips/callum-desk-cuddle/teddy-callum-desk-cuddle-384px.gif" width="300" alt="Teddy: callum desk cuddle"><br>[Callum desk cuddle](teddy-large-clips/callum-desk-cuddle) | <img src="teddy-large-clips/film-night/teddy-film-night-384px.gif" width="300" alt="Teddy: film night"><br>[Film night](teddy-large-clips/film-night) |
+| <img src="teddy-large-clips/playtime/teddy-playtime-384px.gif" width="300" alt="Teddy: playtime"><br>[Playtime](teddy-large-clips/playtime) |  |  |
 
 ### Tunnel and cat tree
 
