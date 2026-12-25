@@ -4,7 +4,7 @@ Animated GIFs and pictures of Teddy the cat.
 
 ## Large clips
 
-Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 19 clips. Each clip loops, and starts and ends on the same sitting picture.
+Size: 768 × 512 px, transparent background, 80 ms for each frame. There are 28 clips. Each clip loops, and starts and ends on the same sitting picture.
 
 Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-size GIF, a pose sheet, all the single frames and the frame times (`timing.json`).
 
@@ -22,8 +22,16 @@ Each folder in [teddy-large-clips](teddy-large-clips) has a large GIF, a half-si
 | | | |
 | :-: | :-: | :-: |
 | <img src="teddy-large-clips/goose-play/teddy-goose-play-384px.gif" width="300" alt="Teddy: goose play"><br>[Goose play](teddy-large-clips/goose-play) | <img src="teddy-large-clips/pom-pom/teddy-pom-pom-384px.gif" width="300" alt="Teddy: pom pom"><br>[Pom pom](teddy-large-clips/pom-pom) | <img src="teddy-large-clips/toy-time/teddy-toy-time-384px.gif" width="300" alt="Teddy: toy time"><br>[Toy time](teddy-large-clips/toy-time) |
-| <img src="teddy-large-clips/feather-toy/teddy-feather-toy-384px.gif" width="300" alt="Teddy: feather toy"><br>[Feather toy](teddy-large-clips/feather-toy) | <img src="teddy-large-clips/bug-catcher/teddy-bug-catcher-384px.gif" width="300" alt="Teddy: bug catcher"><br>[Bug catcher](teddy-large-clips/bug-catcher) | <img src="teddy-large-clips/box-inspector/teddy-box-inspector-384px.gif" width="300" alt="Teddy: box inspector"><br>[Box inspector](teddy-large-clips/box-inspector) |
-| <img src="teddy-large-clips/zoomies/teddy-zoomies-384px.gif" width="300" alt="Teddy: zoomies"><br>[Zoomies](teddy-large-clips/zoomies) |  |  |
+| <img src="teddy-large-clips/toy-mountain/teddy-toy-mountain-384px.gif" width="300" alt="Teddy: toy mountain"><br>[Toy mountain](teddy-large-clips/toy-mountain) | <img src="teddy-large-clips/feather-toy/teddy-feather-toy-384px.gif" width="300" alt="Teddy: feather toy"><br>[Feather toy](teddy-large-clips/feather-toy) | <img src="teddy-large-clips/bug-catcher/teddy-bug-catcher-384px.gif" width="300" alt="Teddy: bug catcher"><br>[Bug catcher](teddy-large-clips/bug-catcher) |
+| <img src="teddy-large-clips/box-inspector/teddy-box-inspector-384px.gif" width="300" alt="Teddy: box inspector"><br>[Box inspector](teddy-large-clips/box-inspector) | <img src="teddy-large-clips/zoomies/teddy-zoomies-384px.gif" width="300" alt="Teddy: zoomies"><br>[Zoomies](teddy-large-clips/zoomies) | <img src="teddy-large-clips/tail-chase/teddy-tail-chase-384px.gif" width="300" alt="Teddy: tail chase"><br>[Tail chase](teddy-large-clips/tail-chase) |
+| <img src="teddy-large-clips/sock-thief/teddy-sock-thief-384px.gif" width="300" alt="Teddy: sock thief"><br>[Sock thief](teddy-large-clips/sock-thief) |  |  |
+
+### Tunnel and cat tree
+
+| | | |
+| :-: | :-: | :-: |
+| <img src="teddy-large-clips/tunnel-dash/teddy-tunnel-dash-384px.gif" width="300" alt="Teddy: tunnel dash"><br>[Tunnel dash](teddy-large-clips/tunnel-dash) | <img src="teddy-large-clips/tunnel-ambush/teddy-tunnel-ambush-384px.gif" width="300" alt="Teddy: tunnel ambush"><br>[Tunnel ambush](teddy-large-clips/tunnel-ambush) | <img src="teddy-large-clips/climb-to-the-top/teddy-climb-to-the-top-384px.gif" width="300" alt="Teddy: climb to the top"><br>[Climb to the top](teddy-large-clips/climb-to-the-top) |
+| <img src="teddy-large-clips/cat-house/teddy-cat-house-384px.gif" width="300" alt="Teddy: cat house"><br>[Cat house](teddy-large-clips/cat-house) | <img src="teddy-large-clips/hammock-nap/teddy-hammock-nap-384px.gif" width="300" alt="Teddy: hammock nap"><br>[Hammock nap](teddy-large-clips/hammock-nap) | <img src="teddy-large-clips/palm-scratcher/teddy-palm-scratcher-384px.gif" width="300" alt="Teddy: palm scratcher"><br>[Palm scratcher](teddy-large-clips/palm-scratcher) |
 
 ## Small GIFs (first version)
 
